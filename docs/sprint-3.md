@@ -1,0 +1,3 @@
+# Sprint 3: React migration
+Run Spring Boot from the root using mvn spring-boot:run (port 8000). In a separate terminal, cd frontend; npm install; npm run dev. Open http://127.0.0.1:5173. Node 22 recommended. The proxy keeps API calls same-origin. No cloud AI or hosting required.
+This increment implements dashboard, upload, scanning, results, transient eligibility and history. The previous UI remains at port 8000 for optimization, audit, export and saved revisions. The React app is not yet a full replacement. Next: migrate editing/revisions, add frontend interaction tests, commit a generated npm lockfile, add production packaging. CI currently uses npm install and pinned direct versions; transitive resolution is not yet locked.
