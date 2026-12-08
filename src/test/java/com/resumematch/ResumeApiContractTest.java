@@ -19,7 +19,7 @@ class ResumeApiContractTest {
     @BeforeEach
     void setUp() throws Exception {
         var mapper = new ObjectMapper();
-        mvc = MockMvcBuilders.standaloneSetup(new ResumeApi(mapper), new ImprovementApi(mapper)).build();
+        mvc = MockMvcBuilders.standaloneSetup(new ResumeApi(mapper, new com.resumematch.service.DocumentService()), new ImprovementApi(mapper)).build();
     }
 
     @Test
